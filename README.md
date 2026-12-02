@@ -148,7 +148,7 @@ make patch
 The patch will be generated at `build/rhythmheavenadvance.bps`.
 
 ## Crédits
-Retrouvez les crédits de l'équipe français [à cette adresse](CREDITS.md) !
+Retrouvez les crédits de l'équipe français à [cette adresse](CREDITS.md) !
 
 ## Contact
 
