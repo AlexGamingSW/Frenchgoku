@@ -57,6 +57,7 @@
 
 *Il réutilise également certains éléments de voix du mod « Paradis du Rythme Mégamix » développé en 2024 par la même équipe que ce patch.*
 
+
 # Crédits de l'équipe anglaise
 ## Programming
 ### Maintainer

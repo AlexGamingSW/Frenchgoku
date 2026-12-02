@@ -1,9 +1,13 @@
 <img width="4604" height="4110" alt="image" src="https://github.com/user-attachments/assets/c5130f66-5016-4f5d-97a5-1db259f2d81f" />
 
 
-# Rhythm Paradise Advance (French) :
-Un patch de localisation française pour le jeu Rhythm Tengoku sorti sur Game Boy Advance. « Rhythm Paradise Advance (French) » cherche à adapter aussi fidèlement que possible les textes, les illustrations et les voix, tout en gardant une cohérence avec la traduction française des autres jeux de la série Rhythm Paradise. 
-Ce projet est basé sur le travail de l'équipe derrière le patch anglais « Rhythm Heaven Advance ».
+# Rhythm Paradise Advance (Français) :
+Un patch de localisation française pour le jeu Rhythm Tengoku sorti sur Game Boy Advance. « Rhythm Paradise Advance (Français) » cherche à adapter aussi fidèlement que possible les textes, les illustrations et les voix, tout en gardant une cohérence avec la traduction française des autres jeux de la série Rhythm Paradise. 
+Ce projet est basé sur le travail de l'équipe derrière le patch anglais « Rhythm Heaven Advance ».
+
+## Télécharger le patch
+- Depuis [GameBanana](https://gamebanana.com/mods/730807)
+- Depuis [ROMhacking.net](https://www.romhacking.net/translations/7912/)
 
 ## Installation
 
@@ -143,18 +147,18 @@ make patch
 
 The patch will be generated at `build/rhythmheavenadvance.bps`.
 
-## Credits
-Check out the full credits [here](CREDITS.md)!
+## Crédits
+Retrouvez les crédits de l'équipe français [à cette adresse](CREDITS.md) !
 
 ## Contact
 
-- **Discord:** https://discord.gg/8PET8w8PU8
-- **GitHub Issues:** [Report bugs](https://github.com/RHAdvance/RhythmHeavenAdvance/issues)
+- **Discord :** [Doublage FR Rhythm Paradise](https://discord.com/invite/chMt7HsKDW)
+- **Assistance via GitHub :** [Signaler un problème](https://github.com/AlexGamingSW/Frenchgoku/issues)
 
-## Disclaimer
+## Clause de non-responsabilité
 
-This is an unofficial fan project and is not affiliated with, endorsed by, or associated with Nintendo. All trademarks and copyrights belong to their respective owners. This patch is intended for personal use only with legally obtained copies of the game.
+Ceci est un projet créé par des fans et n'est pas affilié à Nintendo. Toutes les marques et droits d’auteur appartiennent à leurs propriétaires respectifs. Ce patch est destiné à un usage personnel uniquement, avec un exemplaire du jeu obtenu légalement.
 
-You are NOT permitted to use the patch for commercial purposes.
+Il est INTERDIT de redistribuer ce patch à des fins commerciales.
 
-All rights concerning the assets or source code are reserved by the original authors and Nintendo for Rhythm Tengoku.
+Tous les droits relatifs aux ressources ou au code source de Rhythm Tengoku sont réservés par les auteurs originaux et par Nintendo.
